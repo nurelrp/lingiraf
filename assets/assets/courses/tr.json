@@ -23,7 +23,7 @@
             {
               "id": "abc1-A",
               "role": "hear",
-              "ru": "а",
+              "ru": "«а»",
               "text": "A",
               "parts": [
                 [
@@ -35,7 +35,7 @@
             {
               "id": "abc1-B",
               "role": "hear",
-              "ru": "б",
+              "ru": "«б»",
               "text": "B",
               "parts": [
                 [
@@ -47,7 +47,7 @@
             {
               "id": "abc1-C",
               "role": "hear",
-              "ru": "дж",
+              "ru": "«дж»",
               "text": "C",
               "parts": [
                 [
@@ -59,7 +59,7 @@
             {
               "id": "abc1-Ç",
               "role": "hear",
-              "ru": "ч",
+              "ru": "«ч»",
               "text": "Ç",
               "parts": [
                 [
@@ -71,7 +71,7 @@
             {
               "id": "abc1-D",
               "role": "hear",
-              "ru": "д",
+              "ru": "«д»",
               "text": "D",
               "parts": [
                 [
@@ -83,7 +83,7 @@
             {
               "id": "abc1-E",
               "role": "hear",
-              "ru": "э",
+              "ru": "«э»",
               "text": "E",
               "parts": [
                 [
@@ -95,7 +95,7 @@
             {
               "id": "abc1-F",
               "role": "hear",
-              "ru": "ф",
+              "ru": "«ф»",
               "text": "F",
               "parts": [
                 [
@@ -129,7 +129,7 @@
             {
               "id": "abc2-G",
               "role": "hear",
-              "ru": "г",
+              "ru": "«г»",
               "text": "G",
               "parts": [
                 [
@@ -141,7 +141,7 @@
             {
               "id": "abc2-Ğ",
               "role": "hear",
-              "ru": "молчит, тянет гласную",
+              "ru": "не читается, тянет соседний звук",
               "text": "Ğ",
               "parts": [
                 [
@@ -153,7 +153,7 @@
             {
               "id": "abc2-H",
               "role": "hear",
-              "ru": "х",
+              "ru": "«х»",
               "text": "H",
               "parts": [
                 [
@@ -165,7 +165,7 @@
             {
               "id": "abc2-I",
               "role": "hear",
-              "ru": "ы",
+              "ru": "«ы»",
               "text": "I",
               "parts": [
                 [
@@ -177,7 +177,7 @@
             {
               "id": "abc2-İ",
               "role": "hear",
-              "ru": "и",
+              "ru": "«и»",
               "text": "İ",
               "parts": [
                 [
@@ -189,7 +189,7 @@
             {
               "id": "abc2-J",
               "role": "hear",
-              "ru": "ж",
+              "ru": "«ж»",
               "text": "J",
               "parts": [
                 [
@@ -201,7 +201,7 @@
             {
               "id": "abc2-K",
               "role": "hear",
-              "ru": "к",
+              "ru": "«к»",
               "text": "K",
               "parts": [
                 [
@@ -235,7 +235,7 @@
             {
               "id": "abc3-L",
               "role": "hear",
-              "ru": "л",
+              "ru": "«л»",
               "text": "L",
               "parts": [
                 [
@@ -247,7 +247,7 @@
             {
               "id": "abc3-M",
               "role": "hear",
-              "ru": "м",
+              "ru": "«м»",
               "text": "M",
               "parts": [
                 [
@@ -259,7 +259,7 @@
             {
               "id": "abc3-N",
               "role": "hear",
-              "ru": "н",
+              "ru": "«н»",
               "text": "N",
               "parts": [
                 [
@@ -271,7 +271,7 @@
             {
               "id": "abc3-O",
               "role": "hear",
-              "ru": "о",
+              "ru": "«о»",
               "text": "O",
               "parts": [
                 [
@@ -283,7 +283,7 @@
             {
               "id": "abc3-Ö",
               "role": "hear",
-              "ru": "ё без «й»",
+              "ru": "«ё» как в «мёд»",
               "text": "Ö",
               "parts": [
                 [
@@ -295,7 +295,7 @@
             {
               "id": "abc3-P",
               "role": "hear",
-              "ru": "п",
+              "ru": "«п»",
               "text": "P",
               "parts": [
                 [
@@ -307,7 +307,7 @@
             {
               "id": "abc3-R",
               "role": "hear",
-              "ru": "р",
+              "ru": "«р»",
               "text": "R",
               "parts": [
                 [
@@ -341,7 +341,7 @@
             {
               "id": "abc4-S",
               "role": "hear",
-              "ru": "с",
+              "ru": "«с»",
               "text": "S",
               "parts": [
                 [
@@ -353,7 +353,7 @@
             {
               "id": "abc4-Ş",
               "role": "hear",
-              "ru": "ш",
+              "ru": "«ш»",
               "text": "Ş",
               "parts": [
                 [
@@ -365,7 +365,7 @@
             {
               "id": "abc4-T",
               "role": "hear",
-              "ru": "т",
+              "ru": "«т»",
               "text": "T",
               "parts": [
                 [
@@ -377,7 +377,7 @@
             {
               "id": "abc4-U",
               "role": "hear",
-              "ru": "у",
+              "ru": "«у»",
               "text": "U",
               "parts": [
                 [
@@ -389,7 +389,7 @@
             {
               "id": "abc4-Ü",
               "role": "hear",
-              "ru": "ю без «й»",
+              "ru": "«ю» как в «люк»",
               "text": "Ü",
               "parts": [
                 [
@@ -401,7 +401,7 @@
             {
               "id": "abc4-V",
               "role": "hear",
-              "ru": "в",
+              "ru": "«в»",
               "text": "V",
               "parts": [
                 [
@@ -413,7 +413,7 @@
             {
               "id": "abc4-Y",
               "role": "hear",
-              "ru": "й",
+              "ru": "«й»",
               "text": "Y",
               "parts": [
                 [
@@ -425,7 +425,7 @@
             {
               "id": "abc4-Z",
               "role": "hear",
-              "ru": "з",
+              "ru": "«з»",
               "text": "Z",
               "parts": [
                 [

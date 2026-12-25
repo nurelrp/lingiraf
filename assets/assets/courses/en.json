@@ -15,86 +15,97 @@
             {
               "id": "abc1-a",
               "role": "hear",
-              "ru": "э, эй",
+              "ru": "«э»",
               "text": "A",
               "parts": [
                 [
                   "hat",
                   "шапка"
                 ]
-              ]
+              ],
+              "name": "эй",
+              "tip": "В слове take читается «эй»."
             },
             {
               "id": "abc1-b",
               "role": "hear",
-              "ru": "б",
+              "ru": "«б»",
               "text": "B",
               "parts": [
                 [
                   "bus",
                   "автобус"
                 ]
-              ]
+              ],
+              "name": "би"
             },
             {
               "id": "abc1-c",
               "role": "hear",
-              "ru": "к, с",
+              "ru": "«к»",
               "text": "C",
               "parts": [
                 [
                   "coffee",
                   "кофе"
                 ]
-              ]
+              ],
+              "name": "си",
+              "tip": "В слове city читается «с»: после C стоит i."
             },
             {
               "id": "abc1-d",
               "role": "hear",
-              "ru": "д",
+              "ru": "«д»",
               "text": "D",
               "parts": [
                 [
                   "bread",
                   "хлеб"
                 ]
-              ]
+              ],
+              "name": "ди"
             },
             {
               "id": "abc1-e",
               "role": "hear",
-              "ru": "е, и",
+              "ru": "«е»",
               "text": "E",
               "parts": [
                 [
                   "yes",
                   "да"
                 ]
-              ]
+              ],
+              "name": "и",
+              "tip": "В конце слова обычно не читается: like."
             },
             {
               "id": "abc1-f",
               "role": "hear",
-              "ru": "ф",
+              "ru": "«ф»",
               "text": "F",
               "parts": [
                 [
                   "far",
                   "далеко"
                 ]
-              ]
+              ],
+              "name": "эф"
             },
             {
               "id": "abc1-g",
               "role": "hear",
-              "ru": "г, дж",
+              "ru": "«г»",
               "text": "G",
               "parts": [
                 [
                   "go",
                   "идите"
                 ]
-              ]
+              ],
+              "name": "джи",
+              "tip": "В слове page читается «дж»: после G стоит e."
             }
           ],
           "read": [
@@ -121,86 +132,94 @@
             {
               "id": "abc2-h",
               "role": "hear",
-              "ru": "х, лёгкий выдох",
+              "ru": "«х»",
               "text": "H",
               "parts": [
                 [
                   "hello",
                   "здравствуйте, привет"
                 ]
-              ]
+              ],
+              "name": "эйч"
             },
             {
               "id": "abc2-i",
               "role": "hear",
-              "ru": "и, ай",
+              "ru": "«и»",
               "text": "I",
               "parts": [
                 [
                   "milk",
                   "молоко"
                 ]
-              ]
+              ],
+              "name": "ай",
+              "tip": "В слове like читается «ай»."
             },
             {
               "id": "abc2-j",
               "role": "hear",
-              "ru": "дж",
+              "ru": "«дж»",
               "text": "J",
               "parts": [
                 [
                   "jam",
                   "варенье"
                 ]
-              ]
+              ],
+              "name": "джей"
             },
             {
               "id": "abc2-k",
               "role": "hear",
-              "ru": "к",
+              "ru": "«к»",
               "text": "K",
               "parts": [
                 [
                   "milk",
                   "молоко"
                 ]
-              ]
+              ],
+              "name": "кей"
             },
             {
               "id": "abc2-l",
               "role": "hear",
-              "ru": "л",
+              "ru": "«л»",
               "text": "L",
               "parts": [
                 [
                   "like",
                   "нравится"
                 ]
-              ]
+              ],
+              "name": "эл"
             },
             {
               "id": "abc2-m",
               "role": "hear",
-              "ru": "м",
+              "ru": "«м»",
               "text": "M",
               "parts": [
                 [
                   "menu",
                   "меню"
                 ]
-              ]
+              ],
+              "name": "эм"
             },
             {
               "id": "abc2-n",
               "role": "hear",
-              "ru": "н",
+              "ru": "«н»",
               "text": "N",
               "parts": [
                 [
                   "now",
                   "сейчас"
                 ]
-              ]
+              ],
+              "name": "эн"
             }
           ],
           "read": [
@@ -227,74 +246,83 @@
             {
               "id": "abc3-o",
               "role": "hear",
-              "ru": "о, оу",
+              "ru": "«о»",
               "text": "O",
               "parts": [
                 [
                   "stop",
                   "остановка"
                 ]
-              ]
+              ],
+              "name": "оу",
+              "tip": "В слове go читается «оу»."
             },
             {
               "id": "abc3-p",
               "role": "hear",
-              "ru": "п",
+              "ru": "«п»",
               "text": "P",
               "parts": [
                 [
                   "please",
                   "пожалуйста (когда просим)"
                 ]
-              ]
+              ],
+              "name": "пи"
             },
             {
               "id": "abc3-q",
               "role": "hear",
-              "ru": "кв",
+              "ru": "«кв»",
               "text": "Q",
               "parts": [
                 [
                   "question",
                   "вопрос"
                 ]
-              ]
+              ],
+              "name": "кью"
             },
             {
               "id": "abc3-r",
               "role": "hear",
-              "ru": "р без рычания",
+              "ru": "«р»",
               "text": "R",
               "parts": [
                 [
                   "right",
                   "правый"
                 ]
-              ]
+              ],
+              "name": "ар",
+              "tip": "Язык не дрожит, как в русском «р»."
             },
             {
               "id": "abc3-s",
               "role": "hear",
-              "ru": "с, з",
+              "ru": "«с»",
               "text": "S",
               "parts": [
                 [
                   "soup",
                   "суп"
                 ]
-              ]
+              ],
+              "name": "эс",
+              "tip": "В слове music читается «з»."
             },
             {
               "id": "abc3-t",
               "role": "hear",
-              "ru": "т",
+              "ru": "«т»",
               "text": "T",
               "parts": [
                 [
                   "tea",
                   "чай"
                 ]
-              ]
+              ],
+              "name": "ти"
             }
           ],
           "read": [
@@ -321,79 +349,89 @@
             {
               "id": "abc4-u",
               "role": "hear",
-              "ru": "а, ю",
+              "ru": "«а»",
               "text": "U",
               "parts": [
                 [
                   "bus",
                   "автобус"
                 ]
-              ]
+              ],
+              "name": "ю",
+              "tip": "В слове menu читается «ю»."
             },
             {
               "id": "abc4-v",
               "role": "hear",
-              "ru": "в",
+              "ru": "«в»",
               "text": "V",
               "parts": [
                 [
                   "seven",
                   "семь"
                 ]
-              ]
+              ],
+              "name": "ви"
             },
             {
               "id": "abc4-w",
               "role": "hear",
-              "ru": "у, губы трубочкой",
+              "ru": "«у»",
               "text": "W",
               "parts": [
                 [
                   "water",
                   "вода"
                 ]
-              ]
+              ],
+              "name": "дабл-ю",
+              "tip": "Губы трубочкой, звук короткий."
             },
             {
               "id": "abc4-x",
               "role": "hear",
-              "ru": "кс",
+              "ru": "«кс»",
               "text": "X",
               "parts": [
                 [
                   "taxi",
                   "такси"
                 ]
-              ]
+              ],
+              "name": "экс"
             },
             {
               "id": "abc4-y",
               "role": "hear",
-              "ru": "й",
+              "ru": "«й»",
               "text": "Y",
               "parts": [
                 [
                   "yes",
                   "да"
                 ]
-              ]
+              ],
+              "name": "уай",
+              "tip": "В конце слова happy читается «и»."
             },
             {
               "id": "abc4-z",
               "role": "hear",
-              "ru": "з",
+              "ru": "«з»",
               "text": "Z",
               "parts": [
                 [
                   "zero",
                   "ноль"
                 ]
-              ]
+              ],
+              "name": "зед",
+              "tip": "Американцы называют её «зи»."
             },
             {
               "id": "abc4-th",
               "role": "hear",
-              "ru": "язык между зубами",
+              "ru": "«с», язык между зубами",
               "text": "Th",
               "parts": [
                 [
