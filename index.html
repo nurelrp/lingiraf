@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <base href="/lingiraf/">
+  <meta charset="UTF-8">
+  <meta name="description" content="Английский, кыргызский, турецкий, корейский и китайский с жирафом Тилли">
+  <meta name="theme-color" content="#D8E8F0">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Лингираф">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <title>Лингираф</title>
+  <link rel="manifest" href="manifest.json">
+  <style>body { background: #D8E8F0; }</style>
+</head>
+<body>
+  <script src="flutter_bootstrap.js" async></script>
+  <script>
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+  </script>
+</body>
+</html>

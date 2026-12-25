@@ -1,0 +1,3230 @@
+{
+  "lang": "tr",
+  "letters": [
+    "ç",
+    "ğ",
+    "ı",
+    "ö",
+    "ş",
+    "ü"
+  ],
+  "topics": [
+    {
+      "id": "abc",
+      "kind": "abc",
+      "title": "Алфавит",
+      "testTitle": "Весь алфавит",
+      "lessons": [
+        {
+          "id": "abc1",
+          "title": "A – F",
+          "story": "Почти всё читается, как пишется. Главный обманщик – C.",
+          "phrases": [
+            {
+              "id": "abc1-A",
+              "role": "hear",
+              "ru": "а",
+              "text": "A",
+              "parts": [
+                [
+                  "çay",
+                  "чай"
+                ]
+              ]
+            },
+            {
+              "id": "abc1-B",
+              "role": "hear",
+              "ru": "б",
+              "text": "B",
+              "parts": [
+                [
+                  "bu",
+                  "это"
+                ]
+              ]
+            },
+            {
+              "id": "abc1-C",
+              "role": "hear",
+              "ru": "дж",
+              "text": "C",
+              "parts": [
+                [
+                  "cadde",
+                  "улица"
+                ]
+              ]
+            },
+            {
+              "id": "abc1-Ç",
+              "role": "hear",
+              "ru": "ч",
+              "text": "Ç",
+              "parts": [
+                [
+                  "çorba",
+                  "суп"
+                ]
+              ]
+            },
+            {
+              "id": "abc1-D",
+              "role": "hear",
+              "ru": "д",
+              "text": "D",
+              "parts": [
+                [
+                  "düz",
+                  "прямо"
+                ]
+              ]
+            },
+            {
+              "id": "abc1-E",
+              "role": "hear",
+              "ru": "э",
+              "text": "E",
+              "parts": [
+                [
+                  "et",
+                  "мясо"
+                ]
+              ]
+            },
+            {
+              "id": "abc1-F",
+              "role": "hear",
+              "ru": "ф",
+              "text": "F",
+              "parts": [
+                [
+                  "fiyat",
+                  "цена"
+                ]
+              ]
+            }
+          ],
+          "read": [
+            {
+              "ru": "джаддэ",
+              "text": "cadde"
+            },
+            {
+              "ru": "ада",
+              "text": "ada"
+            },
+            {
+              "ru": "аджаба",
+              "text": "acaba"
+            }
+          ],
+          "scene": []
+        },
+        {
+          "id": "abc2",
+          "title": "G – K",
+          "story": "У турецкого два «и»: с точкой İ и без точки I.",
+          "phrases": [
+            {
+              "id": "abc2-G",
+              "role": "hear",
+              "ru": "г",
+              "text": "G",
+              "parts": [
+                [
+                  "gidin",
+                  "идите"
+                ]
+              ]
+            },
+            {
+              "id": "abc2-Ğ",
+              "role": "hear",
+              "ru": "молчит, тянет гласную",
+              "text": "Ğ",
+              "parts": [
+                [
+                  "değil",
+                  "не"
+                ]
+              ]
+            },
+            {
+              "id": "abc2-H",
+              "role": "hear",
+              "ru": "х",
+              "text": "H",
+              "parts": [
+                [
+                  "hesap",
+                  "счёт"
+                ]
+              ]
+            },
+            {
+              "id": "abc2-I",
+              "role": "hear",
+              "ru": "ы",
+              "text": "I",
+              "parts": [
+                [
+                  "kalkıyor",
+                  "отправляется"
+                ]
+              ]
+            },
+            {
+              "id": "abc2-İ",
+              "role": "hear",
+              "ru": "и",
+              "text": "İ",
+              "parts": [
+                [
+                  "iki",
+                  "два"
+                ]
+              ]
+            },
+            {
+              "id": "abc2-J",
+              "role": "hear",
+              "ru": "ж",
+              "text": "J",
+              "parts": [
+                [
+                  "plaj",
+                  "пляж"
+                ]
+              ]
+            },
+            {
+              "id": "abc2-K",
+              "role": "hear",
+              "ru": "к",
+              "text": "K",
+              "parts": [
+                [
+                  "kahve",
+                  "кофе"
+                ]
+              ]
+            }
+          ],
+          "read": [
+            {
+              "ru": "ики",
+              "text": "iki"
+            },
+            {
+              "ru": "даа",
+              "text": "dağ"
+            },
+            {
+              "ru": "кахвэ",
+              "text": "kahve"
+            }
+          ],
+          "scene": []
+        },
+        {
+          "id": "abc3",
+          "title": "L – R",
+          "story": "Ö – как «ё» в слове «мёд».",
+          "phrases": [
+            {
+              "id": "abc3-L",
+              "role": "hear",
+              "ru": "л",
+              "text": "L",
+              "parts": [
+                [
+                  "lütfen",
+                  "пожалуйста (когда просим)"
+                ]
+              ]
+            },
+            {
+              "id": "abc3-M",
+              "role": "hear",
+              "ru": "м",
+              "text": "M",
+              "parts": [
+                [
+                  "müze",
+                  "музей"
+                ]
+              ]
+            },
+            {
+              "id": "abc3-N",
+              "role": "hear",
+              "ru": "н",
+              "text": "N",
+              "parts": [
+                [
+                  "ne",
+                  "что"
+                ]
+              ]
+            },
+            {
+              "id": "abc3-O",
+              "role": "hear",
+              "ru": "о",
+              "text": "O",
+              "parts": [
+                [
+                  "otobüs",
+                  "автобус"
+                ]
+              ]
+            },
+            {
+              "id": "abc3-Ö",
+              "role": "hear",
+              "ru": "ё без «й»",
+              "text": "Ö",
+              "parts": [
+                [
+                  "dört",
+                  "четыре"
+                ]
+              ]
+            },
+            {
+              "id": "abc3-P",
+              "role": "hear",
+              "ru": "п",
+              "text": "P",
+              "parts": [
+                [
+                  "pahalı",
+                  "дорого"
+                ]
+              ]
+            },
+            {
+              "id": "abc3-R",
+              "role": "hear",
+              "ru": "р",
+              "text": "R",
+              "parts": [
+                [
+                  "var",
+                  "есть"
+                ]
+              ]
+            }
+          ],
+          "read": [
+            {
+              "ru": "дёрт",
+              "text": "dört"
+            },
+            {
+              "ru": "полис",
+              "text": "polis"
+            },
+            {
+              "ru": "оджак",
+              "text": "ocak"
+            }
+          ],
+          "scene": []
+        },
+        {
+          "id": "abc4",
+          "title": "S – Z",
+          "story": "Хвостик меняет звук: S – «с», Ş – «ш».",
+          "phrases": [
+            {
+              "id": "abc4-S",
+              "role": "hear",
+              "ru": "с",
+              "text": "S",
+              "parts": [
+                [
+                  "su",
+                  "вода"
+                ]
+              ]
+            },
+            {
+              "id": "abc4-Ş",
+              "role": "hear",
+              "ru": "ш",
+              "text": "Ş",
+              "parts": [
+                [
+                  "şeker",
+                  "сахар"
+                ]
+              ]
+            },
+            {
+              "id": "abc4-T",
+              "role": "hear",
+              "ru": "т",
+              "text": "T",
+              "parts": [
+                [
+                  "tamam",
+                  "хорошо"
+                ]
+              ]
+            },
+            {
+              "id": "abc4-U",
+              "role": "hear",
+              "ru": "у",
+              "text": "U",
+              "parts": [
+                [
+                  "uzak",
+                  "далеко"
+                ]
+              ]
+            },
+            {
+              "id": "abc4-Ü",
+              "role": "hear",
+              "ru": "ю без «й»",
+              "text": "Ü",
+              "parts": [
+                [
+                  "süt",
+                  "молоко"
+                ]
+              ]
+            },
+            {
+              "id": "abc4-V",
+              "role": "hear",
+              "ru": "в",
+              "text": "V",
+              "parts": [
+                [
+                  "evet",
+                  "да"
+                ]
+              ]
+            },
+            {
+              "id": "abc4-Y",
+              "role": "hear",
+              "ru": "й",
+              "text": "Y",
+              "parts": [
+                [
+                  "yüz",
+                  "сто"
+                ]
+              ]
+            },
+            {
+              "id": "abc4-Z",
+              "role": "hear",
+              "ru": "з",
+              "text": "Z",
+              "parts": [
+                [
+                  "biz",
+                  "мы"
+                ]
+              ]
+            }
+          ],
+          "read": [
+            {
+              "ru": "сют",
+              "text": "süt"
+            },
+            {
+              "ru": "шэкер",
+              "text": "şeker"
+            },
+            {
+              "ru": "юз",
+              "text": "yüz"
+            }
+          ],
+          "scene": []
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "title": "В кафе",
+      "testTitle": "Весь вечер сразу",
+      "lessons": [
+        {
+          "id": "cafe1",
+          "title": "Первый гость",
+          "story": "Гость хочет кофе, а официант говорит только по-турецки.",
+          "phrases": [
+            {
+              "id": "hello",
+              "role": "say",
+              "ru": "Здравствуйте!",
+              "text": "Merhaba!",
+              "accept": [
+                "Merhabalar",
+                "Selam",
+                "İyi günler"
+              ],
+              "parts": [
+                [
+                  "merhaba",
+                  "здравствуйте, привет"
+                ]
+              ],
+              "tip": "Подходит и другу, и незнакомому человеку."
+            },
+            {
+              "id": "water",
+              "role": "say",
+              "ru": "Воды, пожалуйста.",
+              "text": "Su, lütfen.",
+              "accept": [
+                "Bir Su lütfen",
+                "Lütfen Su",
+                "Su alabilir miyim",
+                "Su alabilir miyim lütfen",
+                "Su alabilir miyiz",
+                "Su alabilir miyiz lütfen",
+                "Su verir misiniz",
+                "Su verir misiniz lütfen",
+                "Su getirir misiniz",
+                "Su getirir misiniz lütfen",
+                "Su rica edebilir miyim",
+                "Su rica edebilir miyim lütfen",
+                "Su istiyorum",
+                "Su istiyorum lütfen",
+                "Bir Su alabilir miyim",
+                "Bir Su alabilir miyim lütfen",
+                "Bir Su alabilir miyiz",
+                "Bir Su alabilir miyiz lütfen",
+                "Bir Su verir misiniz",
+                "Bir Su verir misiniz lütfen",
+                "Bir Su getirir misiniz",
+                "Bir Su getirir misiniz lütfen",
+                "Bir Su rica edebilir miyim",
+                "Bir Su rica edebilir miyim lütfen",
+                "Bir Su istiyorum",
+                "Bir Su istiyorum lütfen"
+              ],
+              "parts": [
+                [
+                  "su",
+                  "вода"
+                ],
+                [
+                  "lütfen",
+                  "пожалуйста (когда просим)"
+                ]
+              ],
+              "tip": "Назовите вещь, добавьте lütfen – и просьба готова."
+            },
+            {
+              "id": "coffee-milk",
+              "role": "say",
+              "ru": "Кофе с молоком, пожалуйста.",
+              "text": "Sütlü kahve, lütfen.",
+              "accept": [
+                "Bir Sütlü kahve lütfen",
+                "Lütfen Sütlü kahve",
+                "Sütlü kahve alabilir miyim",
+                "Sütlü kahve alabilir miyim lütfen",
+                "Sütlü kahve alabilir miyiz",
+                "Sütlü kahve alabilir miyiz lütfen",
+                "Sütlü kahve verir misiniz",
+                "Sütlü kahve verir misiniz lütfen",
+                "Sütlü kahve getirir misiniz",
+                "Sütlü kahve getirir misiniz lütfen",
+                "Sütlü kahve rica edebilir miyim",
+                "Sütlü kahve rica edebilir miyim lütfen",
+                "Sütlü kahve istiyorum",
+                "Sütlü kahve istiyorum lütfen",
+                "Bir Sütlü kahve alabilir miyim",
+                "Bir Sütlü kahve alabilir miyim lütfen",
+                "Bir Sütlü kahve alabilir miyiz",
+                "Bir Sütlü kahve alabilir miyiz lütfen",
+                "Bir Sütlü kahve verir misiniz",
+                "Bir Sütlü kahve verir misiniz lütfen",
+                "Bir Sütlü kahve getirir misiniz",
+                "Bir Sütlü kahve getirir misiniz lütfen",
+                "Bir Sütlü kahve rica edebilir miyim",
+                "Bir Sütlü kahve rica edebilir miyim lütfen",
+                "Bir Sütlü kahve istiyorum",
+                "Bir Sütlü kahve istiyorum lütfen"
+              ],
+              "parts": [
+                [
+                  "süt",
+                  "молоко"
+                ],
+                [
+                  "-lü",
+                  "с чем-то"
+                ],
+                [
+                  "kahve",
+                  "кофе"
+                ],
+                [
+                  "lütfen",
+                  "пожалуйста (когда просим)"
+                ]
+              ],
+              "tip": "Sütlü – «с молоком», одним словом. Оно стоит перед kahve."
+            },
+            {
+              "id": "no-sugar",
+              "role": "say",
+              "ru": "Без сахара.",
+              "text": "Şekersiz.",
+              "accept": [
+                "Şekersiz lütfen",
+                "Şekersiz olsun",
+                "Şeker olmasın",
+                "Şeker koymayın",
+                "Şeker koymayın lütfen"
+              ],
+              "parts": [
+                [
+                  "şeker",
+                  "сахар"
+                ],
+                [
+                  "-siz",
+                  "без"
+                ]
+              ],
+              "tip": "«Без» прячется в конце слова. Ş читается как «ш»."
+            },
+            {
+              "id": "thanks",
+              "role": "say",
+              "ru": "Спасибо!",
+              "text": "Teşekkürler!",
+              "accept": [
+                "Teşekkür ederim",
+                "Teşekkür ederiz",
+                "Çok teşekkürler",
+                "Çok teşekkür ederim",
+                "Sağ olun",
+                "Sağolun"
+              ],
+              "parts": [
+                [
+                  "teşekkür",
+                  "благодарность"
+                ],
+                [
+                  "-ler",
+                  "много"
+                ]
+              ],
+              "tip": "Длиннее и вежливее: Teşekkür ederim."
+            }
+          ],
+          "scene": [
+            {
+              "who": "waiter",
+              "text": "Merhaba! Kahve ister misiniz?",
+              "ru": "Здравствуйте! Кофе будете?",
+              "wrong": [
+                "Здравствуйте! Чай будете?",
+                "Спасибо! Кофе вкусный?"
+              ],
+              "parts": [
+                [
+                  "ister misiniz",
+                  "хотите?"
+                ]
+              ]
+            },
+            {
+              "who": "guest",
+              "phrase": "hello"
+            },
+            {
+              "who": "guest",
+              "phrase": "coffee-milk"
+            },
+            {
+              "who": "waiter",
+              "text": "Şeker ekleyeyim mi?",
+              "ru": "Сахар добавить?",
+              "wrong": [
+                "Молоко добавить?",
+                "Сахар закончился?"
+              ],
+              "parts": [
+                [
+                  "ekleyeyim mi",
+                  "добавить?"
+                ]
+              ]
+            },
+            {
+              "who": "guest",
+              "phrase": "no-sugar"
+            },
+            {
+              "who": "guest",
+              "phrase": "thanks"
+            }
+          ],
+          "read": [
+            {
+              "text": "Merhaba! Sütlü kahve, lütfen. Şekersiz. Teşekkürler!",
+              "ask": "Какой кофе просит гость?",
+              "ru": "С молоком, без сахара",
+              "wrong": [
+                "С молоком и сахаром",
+                "Без молока и сахара"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cafe2",
+          "title": "Пора обедать",
+          "story": "Гость проголодался. Официант спрашивает, гость только моргает.",
+          "phrases": [
+            {
+              "id": "menu",
+              "role": "say",
+              "ru": "Можно меню, пожалуйста?",
+              "text": "Menüyü alabilir miyim?",
+              "accept": [
+                "Menü lütfen",
+                "Bir Menü lütfen",
+                "Lütfen Menü",
+                "Menü alabilir miyim",
+                "Menü alabilir miyim lütfen",
+                "Menü alabilir miyiz",
+                "Menü alabilir miyiz lütfen",
+                "Menü verir misiniz",
+                "Menü verir misiniz lütfen",
+                "Menü getirir misiniz",
+                "Menü getirir misiniz lütfen",
+                "Menü rica edebilir miyim",
+                "Menü rica edebilir miyim lütfen",
+                "Menü istiyorum",
+                "Menü istiyorum lütfen",
+                "Bir Menü alabilir miyim",
+                "Bir Menü alabilir miyim lütfen",
+                "Bir Menü alabilir miyiz",
+                "Bir Menü alabilir miyiz lütfen",
+                "Bir Menü verir misiniz",
+                "Bir Menü verir misiniz lütfen",
+                "Bir Menü getirir misiniz",
+                "Bir Menü getirir misiniz lütfen",
+                "Bir Menü rica edebilir miyim",
+                "Bir Menü rica edebilir miyim lütfen",
+                "Bir Menü istiyorum",
+                "Bir Menü istiyorum lütfen",
+                "Menüyü alabilir miyim lütfen",
+                "Menüyü alabilir miyiz",
+                "Menüyü alabilir miyiz lütfen",
+                "Menüyü verir misiniz",
+                "Menüyü verir misiniz lütfen",
+                "Menüyü getirir misiniz",
+                "Menüyü getirir misiniz lütfen",
+                "Menüyü rica edebilir miyim",
+                "Menüyü rica edebilir miyim lütfen",
+                "Menüyü istiyorum",
+                "Menüyü istiyorum lütfen",
+                "Menüyü görebilir miyim",
+                "Menüye bakabilir miyim"
+              ],
+              "parts": [
+                [
+                  "menüyü",
+                  "меню (что?)"
+                ],
+                [
+                  "alabilir miyim",
+                  "можно мне взять?"
+                ]
+              ],
+              "tip": "Alabilir miyim подходит к чему угодно: воде, счёту, стулу."
+            },
+            {
+              "id": "would-like",
+              "role": "hear",
+              "ru": "Что вы желаете?",
+              "text": "Ne istersiniz?",
+              "wrong": [
+                "Что вам не нравится?",
+                "Как вас зовут?"
+              ],
+              "parts": [
+                [
+                  "ne",
+                  "что"
+                ],
+                [
+                  "istersiniz",
+                  "желаете"
+                ]
+              ],
+              "tip": "Окончание -siniz здесь значит «вы»."
+            },
+            {
+              "id": "soup",
+              "role": "say",
+              "ru": "Я возьму суп.",
+              "text": "Ben çorba alayım.",
+              "accept": [
+                "Ben çorba alacağım",
+                "Ben çorba alıyorum",
+                "Ben çorba istiyorum",
+                "Ben bir çorba alayım",
+                "Ben bir çorba alacağım",
+                "Ben bir çorba alıyorum",
+                "Ben bir çorba istiyorum",
+                "Ben çorbayı alayım",
+                "Ben çorbayı alacağım",
+                "Ben çorbayı alıyorum",
+                "Ben çorbayı istiyorum",
+                "çorba alayım",
+                "çorba alacağım",
+                "çorba alıyorum",
+                "çorba istiyorum",
+                "bir çorba alayım",
+                "bir çorba alacağım",
+                "bir çorba alıyorum",
+                "bir çorba istiyorum",
+                "çorbayı alayım",
+                "çorbayı alacağım",
+                "çorbayı alıyorum",
+                "çorbayı istiyorum",
+                "Çorba lütfen",
+                "Çorba alabilir miyim"
+              ],
+              "parts": [
+                [
+                  "ben",
+                  "я"
+                ],
+                [
+                  "çorba",
+                  "суп"
+                ],
+                [
+                  "alayım",
+                  "возьму"
+                ]
+              ],
+              "tip": "Глагол стоит в конце. Ç читается как «ч», а ı без точки – как «ы»."
+            },
+            {
+              "id": "anything-else",
+              "role": "hear",
+              "ru": "Нужно что-нибудь ещё?",
+              "text": "Başka bir şey ister misiniz?",
+              "wrong": [
+                "Всё готово?",
+                "Кто-нибудь ещё придёт?"
+              ],
+              "parts": [
+                [
+                  "başka",
+                  "ещё"
+                ],
+                [
+                  "bir şey",
+                  "что-нибудь"
+                ],
+                [
+                  "ister misiniz",
+                  "хотите?"
+                ]
+              ],
+              "tip": "Misiniz делает вопрос и пишется отдельно."
+            },
+            {
+              "id": "thats-all",
+              "role": "say",
+              "ru": "Это всё, спасибо.",
+              "text": "Bu kadar, teşekkürler.",
+              "accept": [
+                "Bu kadar teşekkür ederim",
+                "Bu kadar sağ olun",
+                "Hepsi bu teşekkürler",
+                "Hepsi bu teşekkür ederim",
+                "Hepsi bu sağ olun",
+                "Hepsi bu kadar teşekkürler",
+                "Hepsi bu kadar teşekkür ederim",
+                "Hepsi bu kadar sağ olun",
+                "Hayır bu kadar teşekkürler",
+                "Hayır bu kadar teşekkür ederim",
+                "Hayır bu kadar sağ olun"
+              ],
+              "parts": [
+                [
+                  "bu",
+                  "это"
+                ],
+                [
+                  "kadar",
+                  "столько"
+                ],
+                [
+                  "teşekkürler",
+                  "спасибо"
+                ]
+              ],
+              "tip": "Дословно «Столько, спасибо»."
+            }
+          ],
+          "scene": [
+            {
+              "who": "guest",
+              "phrase": "menu"
+            },
+            {
+              "who": "waiter",
+              "phrase": "would-like"
+            },
+            {
+              "who": "guest",
+              "phrase": "soup"
+            },
+            {
+              "who": "waiter",
+              "phrase": "anything-else"
+            },
+            {
+              "who": "guest",
+              "phrase": "water"
+            },
+            {
+              "who": "waiter",
+              "text": "Çorba, su. Başka bir şey ister misiniz?",
+              "ru": "Суп, вода. Нужно что-нибудь ещё?",
+              "wrong": [
+                "Суп, вода. Это всё, спасибо.",
+                "Суп остыл. Нужно что-нибудь ещё?"
+              ],
+              "parts": [
+                [
+                  "başka",
+                  "ещё"
+                ]
+              ]
+            },
+            {
+              "who": "guest",
+              "phrase": "thats-all"
+            }
+          ],
+          "read": [
+            {
+              "text": "Ben çorba alayım. Su, lütfen. Bu kadar, teşekkürler.",
+              "ask": "Что закажет гость?",
+              "ru": "Суп и воду",
+              "wrong": [
+                "Суп и кофе",
+                "Только воду"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cafe3",
+          "title": "Чужая тарелка",
+          "story": "Гостям принесли не то. Все говорят сразу, и никто никого не понимает.",
+          "phrases": [
+            {
+              "id": "not-my-order",
+              "role": "say",
+              "ru": "Извините, это не моё.",
+              "text": "Pardon, bu benim değil.",
+              "accept": [
+                "Pardon bu benim siparişim değil",
+                "Affedersiniz bu benim değil",
+                "Affedersiniz bu benim siparişim değil",
+                "Özür dilerim bu benim değil",
+                "Özür dilerim bu benim siparişim değil",
+                "Kusura bakmayın bu benim değil",
+                "Kusura bakmayın bu benim siparişim değil"
+              ],
+              "parts": [
+                [
+                  "pardon",
+                  "извините"
+                ],
+                [
+                  "bu",
+                  "это"
+                ],
+                [
+                  "benim",
+                  "моё"
+                ],
+                [
+                  "değil",
+                  "не"
+                ]
+              ],
+              "tip": "Değil ставят после слова, а русское «не» – перед ним."
+            },
+            {
+              "id": "ordered-tea",
+              "role": "say",
+              "ru": "Мы просили чай, а не кофе.",
+              "text": "Biz kahve değil, çay istedik.",
+              "accept": [
+                "Biz çay istedik kahve değil",
+                "kahve değil çay istedik",
+                "çay istedik kahve değil",
+                "Biz kahve değil çay istemiştik",
+                "Biz çay istemiştik kahve değil",
+                "kahve değil çay istemiştik",
+                "çay istemiştik kahve değil",
+                "Biz kahve değil çay sipariş ettik",
+                "Biz çay sipariş ettik kahve değil",
+                "kahve değil çay sipariş ettik",
+                "çay sipariş ettik kahve değil",
+                "Biz kahve değil çay sipariş etmiştik",
+                "Biz çay sipariş etmiştik kahve değil",
+                "kahve değil çay sipariş etmiştik",
+                "çay sipariş etmiştik kahve değil",
+                "Biz kahve değil çay söyledik",
+                "Biz çay söyledik kahve değil",
+                "kahve değil çay söyledik",
+                "çay söyledik kahve değil"
+              ],
+              "parts": [
+                [
+                  "biz",
+                  "мы"
+                ],
+                [
+                  "kahve değil",
+                  "не кофе"
+                ],
+                [
+                  "çay",
+                  "чай"
+                ],
+                [
+                  "istedik",
+                  "просили"
+                ]
+              ],
+              "tip": "Дословно «Мы не кофе, чай просили». Глагол опять в конце."
+            },
+            {
+              "id": "one-moment",
+              "role": "hear",
+              "ru": "Простите! Одну минуту, пожалуйста.",
+              "text": "Özür dilerim! Bir dakika, lütfen.",
+              "wrong": [
+                "Простите! Вы опоздали на минуту.",
+                "Простите! Мы закрыты."
+              ],
+              "parts": [
+                [
+                  "özür dilerim",
+                  "простите"
+                ],
+                [
+                  "bir dakika",
+                  "одна минута"
+                ],
+                [
+                  "lütfen",
+                  "пожалуйста (когда просим)"
+                ]
+              ],
+              "tip": "Bir – это «один»."
+            },
+            {
+              "id": "meat",
+              "role": "say",
+              "ru": "В супе есть мясо?",
+              "text": "Çorbada et var mı?",
+              "accept": [
+                "Bu çorbada et var mı",
+                "Çorbanın içinde et var mı",
+                "Bu çorbanın içinde et var mı"
+              ],
+              "parts": [
+                [
+                  "çorbada",
+                  "в супе"
+                ],
+                [
+                  "et",
+                  "мясо"
+                ],
+                [
+                  "var mı",
+                  "есть ли?"
+                ]
+              ],
+              "tip": "-da значит «в». А var mı пригодится везде: Su var mı? – «Вода есть?»"
+            },
+            {
+              "id": "bill",
+              "role": "say",
+              "ru": "Счёт, пожалуйста.",
+              "text": "Hesap, lütfen.",
+              "accept": [
+                "Bir Hesap lütfen",
+                "Lütfen Hesap",
+                "Hesap alabilir miyim",
+                "Hesap alabilir miyim lütfen",
+                "Hesap alabilir miyiz",
+                "Hesap alabilir miyiz lütfen",
+                "Hesap verir misiniz",
+                "Hesap verir misiniz lütfen",
+                "Hesap getirir misiniz",
+                "Hesap getirir misiniz lütfen",
+                "Hesap rica edebilir miyim",
+                "Hesap rica edebilir miyim lütfen",
+                "Hesap istiyorum",
+                "Hesap istiyorum lütfen",
+                "Bir Hesap alabilir miyim",
+                "Bir Hesap alabilir miyim lütfen",
+                "Bir Hesap alabilir miyiz",
+                "Bir Hesap alabilir miyiz lütfen",
+                "Bir Hesap verir misiniz",
+                "Bir Hesap verir misiniz lütfen",
+                "Bir Hesap getirir misiniz",
+                "Bir Hesap getirir misiniz lütfen",
+                "Bir Hesap rica edebilir miyim",
+                "Bir Hesap rica edebilir miyim lütfen",
+                "Bir Hesap istiyorum",
+                "Bir Hesap istiyorum lütfen",
+                "Hesabı alabilir miyim",
+                "Hesabı alabilir miyim lütfen",
+                "Hesabı alabilir miyiz",
+                "Hesabı alabilir miyiz lütfen",
+                "Hesabı verir misiniz",
+                "Hesabı verir misiniz lütfen",
+                "Hesabı getirir misiniz",
+                "Hesabı getirir misiniz lütfen",
+                "Hesabı rica edebilir miyim",
+                "Hesabı rica edebilir miyim lütfen",
+                "Hesabı istiyorum",
+                "Hesabı istiyorum lütfen"
+              ],
+              "parts": [
+                [
+                  "hesap",
+                  "счёт"
+                ],
+                [
+                  "lütfen",
+                  "пожалуйста (когда просим)"
+                ]
+              ],
+              "tip": "Можно и так: Hesabı alabilir miyim?"
+            }
+          ],
+          "scene": [
+            {
+              "who": "waiter",
+              "text": "Sütlü kahve!",
+              "ru": "Кофе с молоком!",
+              "wrong": [
+                "Кофе без молока!",
+                "Чай с молоком!"
+              ],
+              "parts": [
+                [
+                  "sütlü",
+                  "с молоком"
+                ]
+              ]
+            },
+            {
+              "who": "guest",
+              "phrase": "not-my-order"
+            },
+            {
+              "who": "guest",
+              "phrase": "ordered-tea"
+            },
+            {
+              "who": "waiter",
+              "phrase": "one-moment"
+            },
+            {
+              "who": "guest",
+              "phrase": "meat"
+            },
+            {
+              "who": "waiter",
+              "text": "Evet, çorbada et var.",
+              "ru": "Да, в супе есть мясо.",
+              "wrong": [
+                "Нет, в супе нет мяса.",
+                "Да, суп уже готов."
+              ],
+              "parts": [
+                [
+                  "evet",
+                  "да"
+                ],
+                [
+                  "var",
+                  "есть"
+                ]
+              ]
+            },
+            {
+              "who": "waiter",
+              "phrase": "anything-else"
+            },
+            {
+              "who": "guest",
+              "phrase": "bill"
+            }
+          ],
+          "read": [
+            {
+              "text": "Pardon, bu benim değil. Biz kahve değil, çay istedik. Hesap, lütfen.",
+              "ask": "Почему гость недоволен?",
+              "ru": "Принесли кофе вместо чая",
+              "wrong": [
+                "Принесли чай вместо кофе",
+                "Не дали меню"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "city",
+      "title": "В городе",
+      "testTitle": "Весь день на ногах",
+      "lessons": [
+        {
+          "id": "city1",
+          "title": "Где музей?",
+          "story": "Турист держит карту вверх ногами, а прохожий говорит только по-турецки.",
+          "phrases": [
+            {
+              "id": "museum",
+              "role": "say",
+              "ru": "Извините, где музей?",
+              "text": "Pardon, müze nerede?",
+              "accept": [
+                "Affedersiniz müze nerede",
+                "Özür dilerim müze nerede",
+                "Pardon müze nerde",
+                "Kusura bakmayın müze nerede",
+                "Afedersiniz müze nerede",
+                "Müze nerede"
+              ],
+              "parts": [
+                [
+                  "pardon",
+                  "извините"
+                ],
+                [
+                  "müze",
+                  "музей"
+                ],
+                [
+                  "nerede",
+                  "где"
+                ]
+              ],
+              "tip": "Nerede ставят в конец: «музей где?»."
+            },
+            {
+              "id": "straight",
+              "role": "hear",
+              "ru": "Идите прямо.",
+              "text": "Düz gidin.",
+              "wrong": [
+                "Идите назад.",
+                "Стойте здесь."
+              ],
+              "parts": [
+                [
+                  "düz",
+                  "прямо"
+                ],
+                [
+                  "gidin",
+                  "идите"
+                ]
+              ],
+              "tip": "Окончание -in – вежливая просьба к «вы»."
+            },
+            {
+              "id": "left",
+              "role": "hear",
+              "ru": "Потом поверните налево.",
+              "text": "Sonra sola dönün.",
+              "wrong": [
+                "Потом поверните направо.",
+                "Потом спросите ещё раз."
+              ],
+              "parts": [
+                [
+                  "sonra",
+                  "потом"
+                ],
+                [
+                  "sola",
+                  "налево"
+                ],
+                [
+                  "dönün",
+                  "поверните"
+                ]
+              ],
+              "tip": "Sola – налево, sağa – направо. Ğ не читается, а тянет гласную."
+            },
+            {
+              "id": "far",
+              "role": "say",
+              "ru": "Это далеко?",
+              "text": "Uzak mı?",
+              "accept": [
+                "Bu uzak mı",
+                "Çok uzak mı",
+                "Orası uzak mı",
+                "Buraya uzak mı"
+              ],
+              "parts": [
+                [
+                  "uzak",
+                  "далеко"
+                ]
+              ],
+              "tip": "Uzak – далеко, uzak mı – далеко ли?"
+            },
+            {
+              "id": "understand",
+              "role": "say",
+              "ru": "Я не понимаю.",
+              "text": "Anlamıyorum.",
+              "accept": [
+                "Ben anlamıyorum",
+                "Anlamadım",
+                "Ben anlamadım"
+              ],
+              "parts": [
+                [
+                  "anlamıyorum",
+                  "не понимаю"
+                ]
+              ],
+              "tip": "Всё в одном слове: anlı – понимать, -mı- – не, -yorum – я сейчас."
+            }
+          ],
+          "scene": [
+            {
+              "who": "tourist",
+              "phrase": "museum"
+            },
+            {
+              "who": "local",
+              "phrase": "straight"
+            },
+            {
+              "who": "tourist",
+              "phrase": "understand"
+            },
+            {
+              "who": "local",
+              "text": "Düz. Sonra sola.",
+              "ru": "Прямо. Потом налево.",
+              "wrong": [
+                "Прямо. Потом направо.",
+                "Налево. Потом прямо."
+              ],
+              "parts": [
+                [
+                  "sonra",
+                  "потом"
+                ]
+              ]
+            },
+            {
+              "who": "tourist",
+              "phrase": "far"
+            },
+            {
+              "who": "local",
+              "text": "Hayır, beş dakika.",
+              "ru": "Нет, пять минут.",
+              "wrong": [
+                "Да, пять часов.",
+                "Нет, две минуты."
+              ],
+              "parts": [
+                [
+                  "beş",
+                  "пять"
+                ]
+              ]
+            },
+            {
+              "who": "tourist",
+              "phrase": "thanks"
+            }
+          ],
+          "read": [
+            {
+              "text": "Pardon, müze nerede? Düz gidin. Sonra sola dönün.",
+              "ask": "Как пройти к музею?",
+              "ru": "Прямо, потом налево",
+              "wrong": [
+                "Прямо, потом направо",
+                "Назад, потом налево"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "city2",
+          "title": "Последний автобус",
+          "story": "Автобус вот-вот уедет. Куда он идёт, турист не знает.",
+          "phrases": [
+            {
+              "id": "centre",
+              "role": "say",
+              "ru": "Этот автобус идёт в центр?",
+              "text": "Bu otobüs merkeze gider mi?",
+              "accept": [
+                "Bu otobüs merkeze gidiyor mu",
+                "Bu otobüs şehir merkezine gider mi",
+                "Bu otobüs şehir merkezine gidiyor mu"
+              ],
+              "parts": [
+                [
+                  "bu otobüs",
+                  "этот автобус"
+                ],
+                [
+                  "merkeze",
+                  "в центр"
+                ],
+                [
+                  "gider mi",
+                  "идёт ли"
+                ]
+              ],
+              "tip": "Окончание -e значит «куда»: merkeze – в центр."
+            },
+            {
+              "id": "ticket",
+              "role": "say",
+              "ru": "Один билет, пожалуйста.",
+              "text": "Bir bilet, lütfen.",
+              "accept": [
+                "Bilet lütfen",
+                "Bir bilet alabilir miyim",
+                "Bir bilet alabilir miyim lütfen",
+                "Bir bilet verir misiniz",
+                "Bir bilet istiyorum",
+                "Bir tane bilet lütfen"
+              ],
+              "parts": [
+                [
+                  "bir",
+                  "один"
+                ],
+                [
+                  "bilet",
+                  "билет"
+                ],
+                [
+                  "lütfen",
+                  "пожалуйста (когда просим)"
+                ]
+              ],
+              "tip": "Снова lütfen: он подходит и к билетам."
+            },
+            {
+              "id": "how-much",
+              "role": "say",
+              "ru": "Сколько это стоит?",
+              "text": "Bu ne kadar?",
+              "accept": [
+                "Ne kadar",
+                "Kaç para",
+                "Bu kaç para",
+                "Bu kaç lira",
+                "Kaç lira",
+                "Fiyatı ne kadar",
+                "Bunun fiyatı ne kadar",
+                "Bu ne kadar tutuyor"
+              ],
+              "parts": [
+                [
+                  "bu",
+                  "это"
+                ],
+                [
+                  "ne kadar",
+                  "сколько"
+                ]
+              ],
+              "tip": "Можно совсем коротко: Ne kadar?"
+            },
+            {
+              "id": "leaves",
+              "role": "say",
+              "ru": "Когда он отправляется?",
+              "text": "Ne zaman kalkıyor?",
+              "accept": [
+                "Ne zaman kalkar",
+                "Ne zaman kalkacak",
+                "Saat kaçta kalkıyor",
+                "Saat kaçta kalkar",
+                "Otobüs ne zaman kalkıyor",
+                "Otobüs ne zaman kalkar"
+              ],
+              "parts": [
+                [
+                  "ne zaman",
+                  "когда"
+                ],
+                [
+                  "kalkıyor",
+                  "отправляется"
+                ]
+              ],
+              "tip": "Ne zaman – дословно «какое время»."
+            },
+            {
+              "id": "next-stop",
+              "role": "hear",
+              "ru": "Выходите на следующей остановке.",
+              "text": "Bir sonraki durakta inin.",
+              "wrong": [
+                "Выходите на этой остановке.",
+                "Садитесь на следующей остановке."
+              ],
+              "parts": [
+                [
+                  "bir sonraki durakta",
+                  "на следующей остановке"
+                ],
+                [
+                  "inin",
+                  "выходите"
+                ]
+              ],
+              "tip": "İnin – выходите, binin – садитесь. Разница в одной букве."
+            }
+          ],
+          "scene": [
+            {
+              "who": "tourist",
+              "phrase": "centre"
+            },
+            {
+              "who": "local",
+              "text": "Evet, binin!",
+              "ru": "Да, садитесь!",
+              "wrong": [
+                "Нет, выходите!",
+                "Да, подождите!"
+              ],
+              "parts": [
+                [
+                  "binin",
+                  "садитесь"
+                ]
+              ]
+            },
+            {
+              "who": "tourist",
+              "phrase": "ticket"
+            },
+            {
+              "who": "tourist",
+              "phrase": "how-much"
+            },
+            {
+              "who": "local",
+              "text": "Bugün ücretsiz.",
+              "ru": "Сегодня бесплатно.",
+              "wrong": [
+                "Сегодня дорого.",
+                "Завтра бесплатно."
+              ],
+              "parts": [
+                [
+                  "bugün",
+                  "сегодня"
+                ],
+                [
+                  "ücretsiz",
+                  "бесплатно"
+                ]
+              ]
+            },
+            {
+              "who": "tourist",
+              "phrase": "leaves"
+            },
+            {
+              "who": "local",
+              "text": "Hemen şimdi!",
+              "ru": "Прямо сейчас!",
+              "wrong": [
+                "Завтра утром!",
+                "Через час!"
+              ],
+              "parts": [
+                [
+                  "şimdi",
+                  "сейчас"
+                ]
+              ]
+            },
+            {
+              "who": "local",
+              "phrase": "next-stop"
+            },
+            {
+              "who": "tourist",
+              "phrase": "thanks"
+            }
+          ],
+          "read": [
+            {
+              "text": "Bu otobüs merkeze gider mi? Evet, binin! Bu ne kadar? Bugün ücretsiz.",
+              "ask": "Сколько стоит билет в центр?",
+              "ru": "Сегодня нисколько",
+              "wrong": [
+                "Сто",
+                "Пятьдесят"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "city3",
+          "title": "Самая большая шапка",
+          "story": "Туристу нравится огромная шапка. Голова у него намного меньше.",
+          "phrases": [
+            {
+              "id": "help",
+              "role": "hear",
+              "ru": "Вам помочь?",
+              "text": "Yardımcı olabilir miyim?",
+              "wrong": [
+                "Вы мне поможете?",
+                "Вы уже уходите?"
+              ],
+              "parts": [
+                [
+                  "yardım",
+                  "помощь"
+                ],
+                [
+                  "olabilir miyim",
+                  "могу ли я"
+                ]
+              ],
+              "tip": "Дословно «Могу ли я быть помощником?»."
+            },
+            {
+              "id": "hat",
+              "role": "say",
+              "ru": "Мне нравится эта шапка.",
+              "text": "Bu şapkayı beğendim.",
+              "accept": [
+                "Bu şapkayı beğeniyorum",
+                "Ben bu şapkayı beğendim",
+                "Bu şapka hoşuma gitti",
+                "Bu şapka hoşuma gidiyor",
+                "Bu şapkayı seviyorum",
+                "Bu şapkayı sevdim"
+              ],
+              "parts": [
+                [
+                  "bu şapkayı",
+                  "эта шапка"
+                ],
+                [
+                  "beğendim",
+                  "мне понравилось"
+                ]
+              ],
+              "tip": "Beğendim – прошедшее время: понравилось с первого взгляда."
+            },
+            {
+              "id": "smaller",
+              "role": "say",
+              "ru": "Есть поменьше?",
+              "text": "Daha küçüğü var mı?",
+              "accept": [
+                "Daha küçük var mı",
+                "Bunun daha küçüğü var mı",
+                "Küçüğü var mı",
+                "Bunun küçüğü var mı",
+                "Daha küçük bir tane var mı",
+                "Daha küçük beden var mı",
+                "Daha küçük bedeni var mı"
+              ],
+              "parts": [
+                [
+                  "daha küçüğü",
+                  "поменьше"
+                ],
+                [
+                  "var mı",
+                  "есть ли?"
+                ]
+              ],
+              "tip": "Daha – «более»: daha küçük – меньше."
+            },
+            {
+              "id": "expensive",
+              "role": "say",
+              "ru": "Это слишком дорого.",
+              "text": "Bu çok pahalı.",
+              "accept": [
+                "Çok pahalı",
+                "Bu fazla pahalı",
+                "Bu çok fazla pahalı",
+                "Fazla pahalı"
+              ],
+              "parts": [
+                [
+                  "bu",
+                  "это"
+                ],
+                [
+                  "çok",
+                  "очень, слишком"
+                ],
+                [
+                  "pahalı",
+                  "дорого"
+                ]
+              ],
+              "tip": "Çok – это и «очень», и «слишком»."
+            },
+            {
+              "id": "take",
+              "role": "say",
+              "ru": "Я возьму это.",
+              "text": "Bunu alıyorum.",
+              "accept": [
+                "Ben bunu alıyorum",
+                "Bunu alacağım",
+                "Ben bunu alacağım",
+                "Bunu alayım",
+                "Ben bunu alayım"
+              ],
+              "parts": [
+                [
+                  "bunu",
+                  "это (что?)"
+                ],
+                [
+                  "alıyorum",
+                  "беру"
+                ]
+              ],
+              "tip": "Bunu – «это» в ответе на вопрос «что?»."
+            }
+          ],
+          "scene": [
+            {
+              "who": "local",
+              "phrase": "help"
+            },
+            {
+              "who": "tourist",
+              "phrase": "hat"
+            },
+            {
+              "who": "tourist",
+              "phrase": "smaller"
+            },
+            {
+              "who": "local",
+              "text": "Evet, buyurun.",
+              "ru": "Да, вот.",
+              "wrong": [
+                "Нет, это последняя.",
+                "Да, но завтра."
+              ],
+              "parts": [
+                [
+                  "buyurun",
+                  "вот, пожалуйста"
+                ]
+              ]
+            },
+            {
+              "who": "tourist",
+              "phrase": "how-much"
+            },
+            {
+              "who": "local",
+              "text": "Yüz.",
+              "ru": "Сто.",
+              "wrong": [
+                "Десять.",
+                "Тысяча."
+              ],
+              "parts": [
+                [
+                  "yüz",
+                  "сто"
+                ]
+              ]
+            },
+            {
+              "who": "tourist",
+              "phrase": "expensive"
+            },
+            {
+              "who": "local",
+              "text": "Tamam, elli.",
+              "ru": "Хорошо, пятьдесят.",
+              "wrong": [
+                "Хорошо, сто пятьдесят.",
+                "Хорошо, до свидания."
+              ],
+              "parts": [
+                [
+                  "elli",
+                  "пятьдесят"
+                ]
+              ]
+            },
+            {
+              "who": "tourist",
+              "phrase": "take"
+            }
+          ],
+          "read": [
+            {
+              "text": "Bu şapkayı beğendim. Bu çok pahalı. Daha küçüğü var mı?",
+              "ask": "Что не так с шапкой?",
+              "ru": "Дорогая и большая",
+              "wrong": [
+                "Дорогая и маленькая",
+                "Дешёвая, но большая"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "friends",
+      "title": "Знакомство",
+      "testTitle": "До последней станции",
+      "lessons": [
+        {
+          "id": "friends1",
+          "title": "Сосед по купе",
+          "story": "Ехать шесть часов. Сосед улыбается и протягивает яблоко.",
+          "phrases": [
+            {
+              "id": "your-name",
+              "role": "hear",
+              "ru": "Как вас зовут?",
+              "text": "Adınız ne?",
+              "wrong": [
+                "Откуда вы?",
+                "Сколько вам лет?"
+              ],
+              "parts": [
+                [
+                  "adınız",
+                  "ваше имя"
+                ],
+                [
+                  "ne",
+                  "что"
+                ]
+              ],
+              "tip": "Ad – имя, adım – моё имя, adınız – ваше."
+            },
+            {
+              "id": "my-name",
+              "role": "say",
+              "ru": "Меня зовут Саша.",
+              "text": "Benim adım Sasha.",
+              "accept": [
+                "Adım Sasha",
+                "Ben Sasha",
+                "Benim adım Saşa",
+                "Adım Saşa",
+                "Ben Saşa",
+                "İsmim Sasha",
+                "Benim ismim Sasha"
+              ],
+              "parts": [
+                [
+                  "benim",
+                  "мой"
+                ],
+                [
+                  "adım",
+                  "моё имя"
+                ]
+              ],
+              "tip": "Окончание -ım значит «мой»: adım."
+            },
+            {
+              "id": "where-from",
+              "role": "hear",
+              "ru": "Откуда вы?",
+              "text": "Nerelisiniz?",
+              "wrong": [
+                "Куда вы едете?",
+                "Как вас зовут?"
+              ],
+              "parts": [
+                [
+                  "nerelisiniz",
+                  "откуда вы"
+                ]
+              ],
+              "tip": "Целый вопрос в одном слове: nere – где, -li – родом, -siniz – вы."
+            },
+            {
+              "id": "from",
+              "role": "say",
+              "ru": "Я из Бишкека.",
+              "text": "Bişkekliyim.",
+              "accept": [
+                "Ben Bişkekliyim",
+                "Bişkek'ten geliyorum",
+                "Ben Bişkek'ten geliyorum",
+                "Bişkek'liyim",
+                "Ben Bişkek'liyim"
+              ],
+              "parts": [
+                [
+                  "Bişkekliyim",
+                  "я из Бишкека"
+                ]
+              ],
+              "tip": "-li – «родом из», -yim – «я»."
+            },
+            {
+              "id": "nice-meet",
+              "role": "say",
+              "ru": "Приятно познакомиться.",
+              "text": "Memnun oldum.",
+              "accept": [
+                "Tanıştığımıza memnun oldum",
+                "Tanıştığıma memnun oldum",
+                "Çok memnun oldum"
+              ],
+              "parts": [
+                [
+                  "memnun",
+                  "рад"
+                ],
+                [
+                  "oldum",
+                  "я стал"
+                ]
+              ],
+              "tip": "Дословно «Я стал рад»."
+            }
+          ],
+          "scene": [
+            {
+              "who": "local",
+              "text": "Merhaba! Adınız ne?",
+              "ru": "Здравствуйте! Как вас зовут?",
+              "wrong": [
+                "Здравствуйте! Откуда вы?",
+                "До свидания! Как вас зовут?"
+              ],
+              "parts": [
+                [
+                  "adınız",
+                  "ваше имя"
+                ]
+              ]
+            },
+            {
+              "who": "tourist",
+              "phrase": "my-name"
+            },
+            {
+              "who": "tourist",
+              "phrase": "nice-meet"
+            },
+            {
+              "who": "local",
+              "phrase": "where-from"
+            },
+            {
+              "who": "tourist",
+              "phrase": "from"
+            },
+            {
+              "who": "local",
+              "text": "Bişkek mi? Güzel şehir!",
+              "ru": "Бишкек? Красивый город!",
+              "wrong": [
+                "Бишкек? Далёкий город!",
+                "Бишкек? Красивое имя!"
+              ],
+              "parts": [
+                [
+                  "güzel",
+                  "красивый"
+                ],
+                [
+                  "şehir",
+                  "город"
+                ]
+              ]
+            }
+          ],
+          "read": [
+            {
+              "text": "Merhaba! Benim adım Sasha. Bişkekliyim. Memnun oldum.",
+              "ask": "Что Саша рассказывает о себе?",
+              "ru": "Имя и город",
+              "wrong": [
+                "Имя и возраст",
+                "Город и работу"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "friends2",
+          "title": "Четыреста фотографий",
+          "story": "Сосед достаёт телефон. Почти на всех снимках кот.",
+          "phrases": [
+            {
+              "id": "family",
+              "role": "hear",
+              "ru": "Это моя семья.",
+              "text": "Bu benim ailem.",
+              "wrong": [
+                "Это моя работа.",
+                "Это мой дом."
+              ],
+              "parts": [
+                [
+                  "bu",
+                  "это"
+                ],
+                [
+                  "benim",
+                  "мой"
+                ],
+                [
+                  "ailem",
+                  "моя семья"
+                ]
+              ],
+              "tip": "Aile – семья, ailem – моя семья."
+            },
+            {
+              "id": "photo",
+              "role": "say",
+              "ru": "Какая красивая фотография!",
+              "text": "Ne güzel bir fotoğraf!",
+              "accept": [
+                "Ne güzel fotoğraf",
+                "Güzel fotoğraf",
+                "Çok güzel bir fotoğraf",
+                "Çok güzel fotoğraf",
+                "Güzel bir fotoğraf",
+                "Fotoğraf çok güzel",
+                "Ne güzel bir resim"
+              ],
+              "parts": [
+                [
+                  "ne güzel",
+                  "как красиво"
+                ],
+                [
+                  "bir",
+                  "один"
+                ],
+                [
+                  "fotoğraf",
+                  "фотография"
+                ]
+              ],
+              "tip": "Ne güzel! – одни эти два слова уже похвала."
+            },
+            {
+              "id": "kids-q",
+              "role": "hear",
+              "ru": "У вас есть дети?",
+              "text": "Çocuğunuz var mı?",
+              "wrong": [
+                "У вас есть время?",
+                "У вас есть кот?"
+              ],
+              "parts": [
+                [
+                  "çocuğunuz",
+                  "ваш ребёнок"
+                ],
+                [
+                  "var mı",
+                  "есть ли?"
+                ]
+              ],
+              "tip": "Var – есть, yok – нет."
+            },
+            {
+              "id": "two-kids",
+              "role": "say",
+              "ru": "У меня двое детей.",
+              "text": "İki çocuğum var.",
+              "accept": [
+                "Benim iki çocuğum var"
+              ],
+              "parts": [
+                [
+                  "iki",
+                  "два"
+                ],
+                [
+                  "çocuğum",
+                  "мой ребёнок"
+                ],
+                [
+                  "var",
+                  "есть"
+                ]
+              ],
+              "tip": "После числа слово остаётся в единственном числе: iki çocuk."
+            },
+            {
+              "id": "work",
+              "role": "say",
+              "ru": "Я работаю в школе.",
+              "text": "Bir okulda çalışıyorum.",
+              "accept": [
+                "Okulda çalışıyorum",
+                "Ben okulda çalışıyorum",
+                "Ben bir okulda çalışıyorum"
+              ],
+              "parts": [
+                [
+                  "bir",
+                  "один"
+                ],
+                [
+                  "okulda",
+                  "в школе"
+                ],
+                [
+                  "çalışıyorum",
+                  "я работаю"
+                ]
+              ],
+              "tip": "Окончание -da значит «где»: okulda – в школе."
+            }
+          ],
+          "scene": [
+            {
+              "who": "local",
+              "phrase": "family"
+            },
+            {
+              "who": "tourist",
+              "phrase": "photo"
+            },
+            {
+              "who": "local",
+              "phrase": "kids-q"
+            },
+            {
+              "who": "tourist",
+              "phrase": "two-kids"
+            },
+            {
+              "who": "local",
+              "text": "Ne iş yapıyorsunuz?",
+              "ru": "Кем вы работаете?",
+              "wrong": [
+                "Где вы живёте?",
+                "Когда вы приехали?"
+              ],
+              "parts": [
+                [
+                  "iş",
+                  "работа"
+                ],
+                [
+                  "yapıyorsunuz",
+                  "вы делаете"
+                ]
+              ]
+            },
+            {
+              "who": "tourist",
+              "phrase": "work"
+            },
+            {
+              "who": "local",
+              "text": "Bu bizim kedimiz. Üç yaşında.",
+              "ru": "Это наш кот. Ему три года.",
+              "wrong": [
+                "Это наш дом. Ему три года.",
+                "Это наш кот. Ему десять лет."
+              ],
+              "parts": [
+                [
+                  "bizim",
+                  "наш"
+                ],
+                [
+                  "kedi",
+                  "кот"
+                ],
+                [
+                  "üç",
+                  "три"
+                ]
+              ]
+            }
+          ],
+          "read": [
+            {
+              "text": "Bişkekliyim. İki çocuğum var. Bir okulda çalışıyorum.",
+              "ask": "Что мы узнали о Саше?",
+              "ru": "Двое детей, работа в школе",
+              "wrong": [
+                "Двое детей, работа в кафе",
+                "Детей нет, работа в школе"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "friends3",
+          "title": "Скоро приедем",
+          "story": "Поезд тормозит. Сосед не хочет прощаться.",
+          "phrases": [
+            {
+              "id": "tea-offer",
+              "role": "hear",
+              "ru": "Хотите чаю?",
+              "text": "Çay ister misiniz?",
+              "wrong": [
+                "Хотите спать?",
+                "Хотите выйти?"
+              ],
+              "parts": [
+                [
+                  "çay",
+                  "чай"
+                ],
+                [
+                  "ister misiniz",
+                  "хотите"
+                ]
+              ],
+              "tip": "Чай в Турции предлагают везде, даже в магазине."
+            },
+            {
+              "id": "learning",
+              "role": "say",
+              "ru": "Я ещё только учусь.",
+              "text": "Daha yeni öğreniyorum.",
+              "accept": [
+                "Yeni öğreniyorum",
+                "Ben yeni öğreniyorum",
+                "Ben daha yeni öğreniyorum",
+                "Öğreniyorum",
+                "Hâlâ öğreniyorum",
+                "Hala öğreniyorum",
+                "Henüz öğreniyorum"
+              ],
+              "parts": [
+                [
+                  "daha",
+                  "ещё"
+                ],
+                [
+                  "yeni",
+                  "недавно"
+                ],
+                [
+                  "öğreniyorum",
+                  "учусь"
+                ]
+              ],
+              "tip": "Окончание -yorum: я делаю это сейчас. Вы видели его в anlamıyorum."
+            },
+            {
+              "id": "number",
+              "role": "hear",
+              "ru": "Запишите мой номер.",
+              "text": "Numaramı yazın.",
+              "wrong": [
+                "Забудьте мой номер.",
+                "Назовите ваш адрес."
+              ],
+              "parts": [
+                [
+                  "numaramı",
+                  "мой номер"
+                ],
+                [
+                  "yazın",
+                  "запишите"
+                ]
+              ],
+              "tip": "Окончание -ın – вежливая просьба к «вы», как в gidin."
+            },
+            {
+              "id": "slower",
+              "role": "say",
+              "ru": "Говорите медленнее, пожалуйста.",
+              "text": "Daha yavaş konuşun, lütfen.",
+              "accept": [
+                "Lütfen daha yavaş konuşun",
+                "Yavaş konuşun lütfen",
+                "Lütfen yavaş konuşun",
+                "Daha yavaş konuşur musunuz",
+                "Daha yavaş konuşur musunuz lütfen",
+                "Biraz daha yavaş konuşur musunuz",
+                "Daha yavaş konuşabilir misiniz"
+              ],
+              "parts": [
+                [
+                  "daha",
+                  "ещё"
+                ],
+                [
+                  "yavaş",
+                  "медленно"
+                ],
+                [
+                  "konuşun",
+                  "говорите"
+                ]
+              ],
+              "tip": "Yavaş – медленно, daha yavaş – медленнее."
+            },
+            {
+              "id": "bye",
+              "role": "say",
+              "ru": "До свидания!",
+              "text": "Hoşça kalın!",
+              "accept": [
+                "Hoşçakalın",
+                "Görüşürüz",
+                "Güle güle",
+                "İyi günler",
+                "Görüşmek üzere"
+              ],
+              "parts": [
+                [
+                  "hoşça",
+                  "хорошо"
+                ],
+                [
+                  "kalın",
+                  "оставайтесь"
+                ]
+              ],
+              "tip": "Так говорит тот, кто уходит. Ему отвечают: Güle güle."
+            }
+          ],
+          "scene": [
+            {
+              "who": "local",
+              "text": "Güzel konuşuyorsunuz!",
+              "ru": "Вы хорошо говорите!",
+              "wrong": [
+                "Вы говорите слишком быстро!",
+                "Вы хорошо поёте!"
+              ],
+              "parts": [
+                [
+                  "konuşuyorsunuz",
+                  "вы говорите"
+                ]
+              ]
+            },
+            {
+              "who": "tourist",
+              "phrase": "learning"
+            },
+            {
+              "who": "local",
+              "phrase": "tea-offer"
+            },
+            {
+              "who": "tourist",
+              "phrase": "thanks"
+            },
+            {
+              "who": "local",
+              "phrase": "number"
+            },
+            {
+              "who": "tourist",
+              "phrase": "slower"
+            },
+            {
+              "who": "local",
+              "text": "Tamam. Bir kez daha, yavaşça.",
+              "ru": "Хорошо. Ещё раз, медленно.",
+              "wrong": [
+                "Хорошо. Завтра, быстро.",
+                "Извините, я не понимаю."
+              ],
+              "parts": [
+                [
+                  "bir kez daha",
+                  "ещё раз"
+                ],
+                [
+                  "yavaşça",
+                  "медленно"
+                ]
+              ]
+            },
+            {
+              "who": "tourist",
+              "phrase": "bye"
+            }
+          ],
+          "read": [
+            {
+              "text": "Daha yeni öğreniyorum. Daha yavaş konuşun, lütfen. Teşekkürler! Hoşça kalın!",
+              "ask": "О чём просит Саша?",
+              "ru": "Говорить медленнее",
+              "wrong": [
+                "Говорить громче",
+                "Повторить адрес"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "doctor",
+      "title": "У врача",
+      "testTitle": "Полный осмотр",
+      "lessons": [
+        {
+          "id": "doctor1",
+          "title": "Громкий чих",
+          "story": "Пациент чихает так, что с двери падает табличка.",
+          "phrases": [
+            {
+              "id": "whats-wrong",
+              "role": "hear",
+              "ru": "Что у вас болит?",
+              "text": "Nereniz ağrıyor?",
+              "wrong": [
+                "Что у вас в сумке?",
+                "Когда вы придёте?"
+              ],
+              "parts": [
+                [
+                  "nereniz",
+                  "ваше место"
+                ],
+                [
+                  "ağrıyor",
+                  "болит"
+                ]
+              ],
+              "tip": "Nere – место, nereniz – какое ваше место."
+            },
+            {
+              "id": "head",
+              "role": "say",
+              "ru": "У меня болит голова.",
+              "text": "Başım ağrıyor.",
+              "accept": [
+                "Benim başım ağrıyor",
+                "Baş ağrım var",
+                "Kafam ağrıyor"
+              ],
+              "parts": [
+                [
+                  "başım",
+                  "моя голова"
+                ],
+                [
+                  "ağrıyor",
+                  "болит"
+                ]
+              ],
+              "tip": "Baş – голова, başım – моя голова."
+            },
+            {
+              "id": "fever",
+              "role": "say",
+              "ru": "У меня температура.",
+              "text": "Ateşim var.",
+              "accept": [
+                "Benim ateşim var",
+                "Ateşim çıktı"
+              ],
+              "parts": [
+                [
+                  "ateşim",
+                  "мой жар"
+                ],
+                [
+                  "var",
+                  "есть"
+                ]
+              ],
+              "tip": "Ateş – это ещё и «огонь»."
+            },
+            {
+              "id": "since-yesterday",
+              "role": "say",
+              "ru": "Со вчерашнего дня.",
+              "text": "Dünden beri.",
+              "accept": [
+                "Dünden bu yana"
+              ],
+              "parts": [
+                [
+                  "dünden",
+                  "со вчера"
+                ],
+                [
+                  "beri",
+                  "с тех пор"
+                ]
+              ],
+              "tip": "Окончание -den значит «с, из»: dünden – со вчера."
+            },
+            {
+              "id": "open-mouth",
+              "role": "hear",
+              "ru": "Откройте рот, пожалуйста.",
+              "text": "Ağzınızı açın, lütfen.",
+              "wrong": [
+                "Закройте окно, пожалуйста.",
+                "Закройте глаза, пожалуйста."
+              ],
+              "parts": [
+                [
+                  "ağzınızı",
+                  "ваш рот"
+                ],
+                [
+                  "açın",
+                  "откройте"
+                ]
+              ],
+              "tip": "Ağız – рот, ağzınız – ваш рот: одна гласная пропала."
+            }
+          ],
+          "scene": [
+            {
+              "who": "doctor",
+              "text": "Merhaba! Nereniz ağrıyor?",
+              "ru": "Здравствуйте! Что у вас болит?",
+              "wrong": [
+                "Здравствуйте! Кто следующий?",
+                "До свидания! Не болейте!"
+              ],
+              "parts": [
+                [
+                  "ağrıyor",
+                  "болит"
+                ]
+              ]
+            },
+            {
+              "who": "patient",
+              "phrase": "head"
+            },
+            {
+              "who": "patient",
+              "phrase": "fever"
+            },
+            {
+              "who": "doctor",
+              "text": "Uzun zamandır mı?",
+              "ru": "Давно?",
+              "wrong": [
+                "Сильно?",
+                "Где?"
+              ],
+              "parts": [
+                [
+                  "uzun zamandır",
+                  "давно"
+                ]
+              ]
+            },
+            {
+              "who": "patient",
+              "phrase": "since-yesterday"
+            },
+            {
+              "who": "doctor",
+              "phrase": "open-mouth"
+            }
+          ],
+          "read": [
+            {
+              "text": "Başım ağrıyor. Ateşim var. Dünden beri.",
+              "ask": "Что случилось с пациентом?",
+              "ru": "Болит голова и температура",
+              "wrong": [
+                "Болит нога и температура",
+                "Болит голова и кашель"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "doctor2",
+          "title": "Загадочный рецепт",
+          "story": "Врач пишет рецепт. Прочитать его не может даже врач.",
+          "phrases": [
+            {
+              "id": "allergic",
+              "role": "say",
+              "ru": "У меня аллергия на орехи.",
+              "text": "Kuruyemişe alerjim var.",
+              "accept": [
+                "Benim kuruyemişe alerjim var",
+                "Kuruyemiş alerjim var",
+                "Kuruyemişlere alerjim var"
+              ],
+              "parts": [
+                [
+                  "kuruyemişe",
+                  "на орехи"
+                ],
+                [
+                  "alerjim",
+                  "моя аллергия"
+                ],
+                [
+                  "var",
+                  "есть"
+                ]
+              ],
+              "tip": "Окончание -e значит «на что»: süte – на молоко."
+            },
+            {
+              "id": "take-pill",
+              "role": "hear",
+              "ru": "Принимайте два раза в день.",
+              "text": "Günde iki kez alın.",
+              "wrong": [
+                "Принимайте раз в неделю.",
+                "Приходите два раза в день."
+              ],
+              "parts": [
+                [
+                  "günde",
+                  "в день"
+                ],
+                [
+                  "iki kez",
+                  "два раза"
+                ],
+                [
+                  "alın",
+                  "принимайте"
+                ]
+              ],
+              "tip": "Gün – день, günde – в день."
+            },
+            {
+              "id": "after-meal",
+              "role": "hear",
+              "ru": "После еды.",
+              "text": "Yemekten sonra.",
+              "wrong": [
+                "До еды.",
+                "Вместо еды."
+              ],
+              "parts": [
+                [
+                  "yemekten",
+                  "от еды"
+                ],
+                [
+                  "sonra",
+                  "после"
+                ]
+              ],
+              "tip": "Sonra вы знаете как «потом». После слова на -den оно значит «после»."
+            },
+            {
+              "id": "pharmacy",
+              "role": "say",
+              "ru": "Где аптека?",
+              "text": "Eczane nerede?",
+              "accept": [
+                "Eczane nerde",
+                "En yakın eczane nerede",
+                "Bir eczane nerede"
+              ],
+              "parts": [
+                [
+                  "eczane",
+                  "аптека"
+                ],
+                [
+                  "nerede",
+                  "где"
+                ]
+              ],
+              "tip": "Ищите вывеску с красной буквой E: это eczane."
+            },
+            {
+              "id": "cough",
+              "role": "say",
+              "ru": "Есть что-нибудь от кашля?",
+              "text": "Öksürük için bir şey var mı?",
+              "accept": [
+                "Öksürük için bir şeyiniz var mı",
+                "Öksürüğe karşı bir şey var mı",
+                "Öksürük için ilaç var mı",
+                "Öksürük için ilacınız var mı",
+                "Öksürük ilacı var mı"
+              ],
+              "parts": [
+                [
+                  "öksürük",
+                  "кашель"
+                ],
+                [
+                  "için",
+                  "для"
+                ],
+                [
+                  "bir şey",
+                  "что-нибудь"
+                ],
+                [
+                  "var mı",
+                  "есть ли?"
+                ]
+              ],
+              "tip": "İçin ставят после слова: çocuk için – для ребёнка."
+            }
+          ],
+          "scene": [
+            {
+              "who": "doctor",
+              "text": "Alerjiniz var mı?",
+              "ru": "У вас есть аллергия?",
+              "wrong": [
+                "У вас есть билет?",
+                "У вас есть рецепт?"
+              ],
+              "parts": [
+                [
+                  "alerjiniz",
+                  "ваша аллергия"
+                ]
+              ]
+            },
+            {
+              "who": "patient",
+              "phrase": "allergic"
+            },
+            {
+              "who": "patient",
+              "phrase": "cough"
+            },
+            {
+              "who": "doctor",
+              "phrase": "take-pill"
+            },
+            {
+              "who": "doctor",
+              "phrase": "after-meal"
+            },
+            {
+              "who": "patient",
+              "phrase": "pharmacy"
+            },
+            {
+              "who": "doctor",
+              "text": "Yakın, birinci katta.",
+              "ru": "Рядом, на первом этаже.",
+              "wrong": [
+                "Далеко, на пятом этаже.",
+                "Рядом, но она закрыта."
+              ],
+              "parts": [
+                [
+                  "yakın",
+                  "рядом"
+                ],
+                [
+                  "birinci katta",
+                  "на первом этаже"
+                ]
+              ]
+            },
+            {
+              "who": "patient",
+              "phrase": "thanks"
+            }
+          ],
+          "read": [
+            {
+              "text": "Günde iki kez alın. Yemekten sonra.",
+              "ask": "Как принимать лекарство?",
+              "ru": "Два раза в день после еды",
+              "wrong": [
+                "Раз в день после еды",
+                "Два раза в день до еды"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "doctor3",
+          "title": "Банановая кожура",
+          "story": "Кто-то поскользнулся на банане. Да, так бывает не только в кино.",
+          "phrases": [
+            {
+              "id": "sos",
+              "role": "say",
+              "ru": "Помогите!",
+              "text": "İmdat!",
+              "accept": [
+                "Yardım edin",
+                "Lütfen yardım edin",
+                "Yardım edin lütfen",
+                "Bana yardım edin"
+              ],
+              "parts": [
+                [
+                  "imdat",
+                  "помогите"
+                ]
+              ],
+              "tip": "Это крик о помощи. Спокойная просьба: Yardım eder misiniz?"
+            },
+            {
+              "id": "dont-move",
+              "role": "hear",
+              "ru": "Не двигайтесь.",
+              "text": "Kımıldamayın.",
+              "wrong": [
+                "Не шумите.",
+                "Идите быстрее."
+              ],
+              "parts": [
+                [
+                  "kımıldamayın",
+                  "не двигайтесь"
+                ]
+              ],
+              "tip": "-ma- в середине слова – это «не»."
+            },
+            {
+              "id": "cant-walk",
+              "role": "say",
+              "ru": "Я не могу идти.",
+              "text": "Yürüyemiyorum.",
+              "accept": [
+                "Ben yürüyemiyorum",
+                "Yürüyemem"
+              ],
+              "parts": [
+                [
+                  "yürüyemiyorum",
+                  "не могу идти"
+                ]
+              ],
+              "tip": "-emi- в середине слова – «не могу»."
+            },
+            {
+              "id": "ambulance",
+              "role": "say",
+              "ru": "Вызовите скорую, пожалуйста!",
+              "text": "Ambulans çağırın, lütfen!",
+              "accept": [
+                "Lütfen ambulans çağırın",
+                "Bir ambulans çağırın lütfen",
+                "Lütfen bir ambulans çağırın",
+                "Ambulans çağırın",
+                "Ambulans çağırır mısınız",
+                "Ambulans çağırır mısınız lütfen"
+              ],
+              "parts": [
+                [
+                  "ambulans",
+                  "скорая помощь"
+                ],
+                [
+                  "çağırın",
+                  "вызовите"
+                ]
+              ],
+              "tip": "Телефон скорой в Турции – 112."
+            },
+            {
+              "id": "better",
+              "role": "hear",
+              "ru": "Вам уже лучше?",
+              "text": "Daha iyi misiniz?",
+              "wrong": [
+                "Вам уже пора?",
+                "Вам холодно?"
+              ],
+              "parts": [
+                [
+                  "daha iyi",
+                  "лучше"
+                ]
+              ],
+              "tip": "Daha и слово – сравнение: daha küçük, daha iyi."
+            }
+          ],
+          "scene": [
+            {
+              "who": "patient",
+              "phrase": "sos"
+            },
+            {
+              "who": "doctor",
+              "text": "Ben doktorum. Kımıldamayın.",
+              "ru": "Я врач. Не двигайтесь.",
+              "wrong": [
+                "Я турист. Не двигайтесь.",
+                "Я врач. Идите быстрее."
+              ],
+              "parts": [
+                [
+                  "doktor",
+                  "врач"
+                ]
+              ]
+            },
+            {
+              "who": "patient",
+              "phrase": "cant-walk"
+            },
+            {
+              "who": "patient",
+              "phrase": "ambulance"
+            },
+            {
+              "who": "doctor",
+              "text": "Ambulans geliyor.",
+              "ru": "Скорая уже едет.",
+              "wrong": [
+                "Скорая уже уехала.",
+                "Автобус уже едет."
+              ],
+              "parts": [
+                [
+                  "geliyor",
+                  "уже в пути"
+                ]
+              ]
+            },
+            {
+              "who": "doctor",
+              "phrase": "better"
+            },
+            {
+              "who": "patient",
+              "text": "Evet, teşekkürler!",
+              "ru": "Да, спасибо!",
+              "accept": [
+                "Evet teşekkür ederim",
+                "Evet çok teşekkürler",
+                "Evet sağ olun",
+                "Evet çok teşekkür ederim"
+              ],
+              "parts": [
+                [
+                  "evet",
+                  "да"
+                ]
+              ]
+            }
+          ],
+          "read": [
+            {
+              "text": "İmdat! Yürüyemiyorum. Ambulans çağırın, lütfen!",
+              "ask": "Что нужно пациенту?",
+              "ru": "Скорая помощь",
+              "wrong": [
+                "Такси до гостиницы",
+                "Новый билет"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "finalScene": [
+    {
+      "who": "waiter",
+      "text": "Merhaba! Ne istersiniz?",
+      "ru": "Здравствуйте! Что вы желаете?",
+      "wrong": [
+        "Здравствуйте! Нужно что-нибудь ещё?",
+        "Спасибо! Что вы желаете?"
+      ],
+      "parts": [
+        [
+          "istersiniz",
+          "желаете"
+        ]
+      ]
+    },
+    {
+      "who": "guest",
+      "text": "Şekersiz çay, lütfen.",
+      "ru": "Чай без сахара, пожалуйста.",
+      "accept": [
+        "Bir Şekersiz çay lütfen",
+        "Lütfen Şekersiz çay",
+        "Şekersiz çay alabilir miyim",
+        "Şekersiz çay alabilir miyim lütfen",
+        "Şekersiz çay alabilir miyiz",
+        "Şekersiz çay alabilir miyiz lütfen",
+        "Şekersiz çay verir misiniz",
+        "Şekersiz çay verir misiniz lütfen",
+        "Şekersiz çay getirir misiniz",
+        "Şekersiz çay getirir misiniz lütfen",
+        "Şekersiz çay rica edebilir miyim",
+        "Şekersiz çay rica edebilir miyim lütfen",
+        "Şekersiz çay istiyorum",
+        "Şekersiz çay istiyorum lütfen",
+        "Bir Şekersiz çay alabilir miyim",
+        "Bir Şekersiz çay alabilir miyim lütfen",
+        "Bir Şekersiz çay alabilir miyiz",
+        "Bir Şekersiz çay alabilir miyiz lütfen",
+        "Bir Şekersiz çay verir misiniz",
+        "Bir Şekersiz çay verir misiniz lütfen",
+        "Bir Şekersiz çay getirir misiniz",
+        "Bir Şekersiz çay getirir misiniz lütfen",
+        "Bir Şekersiz çay rica edebilir miyim",
+        "Bir Şekersiz çay rica edebilir miyim lütfen",
+        "Bir Şekersiz çay istiyorum",
+        "Bir Şekersiz çay istiyorum lütfen",
+        "Çay lütfen şekersiz",
+        "Çay lütfen şekersiz olsun"
+      ],
+      "parts": [
+        [
+          "şekersiz",
+          "без сахара"
+        ],
+        [
+          "lütfen",
+          "пожалуйста (когда просим)"
+        ]
+      ]
+    },
+    {
+      "who": "waiter",
+      "text": "Bir dakika, lütfen. Başka bir şey ister misiniz?",
+      "ru": "Одну минуту, пожалуйста. Нужно что-нибудь ещё?",
+      "wrong": [
+        "Одну минуту, пожалуйста. Счёт нужен?",
+        "Простите, больше ничего нет."
+      ],
+      "parts": [
+        [
+          "bir dakika",
+          "одна минута"
+        ],
+        [
+          "başka",
+          "ещё"
+        ]
+      ]
+    },
+    {
+      "who": "guest",
+      "text": "Etsiz çorba var mı?",
+      "ru": "Суп без мяса есть?",
+      "accept": [
+        "Etsiz çorbanız var mı",
+        "Sizde etsiz çorba var mı",
+        "Çorba etsiz var mı"
+      ],
+      "parts": [
+        [
+          "etsiz",
+          "без мяса"
+        ],
+        [
+          "var mı",
+          "есть ли?"
+        ]
+      ]
+    },
+    {
+      "who": "waiter",
+      "text": "Özür dilerim, çorbada et var.",
+      "ru": "Извините, в супе есть мясо.",
+      "wrong": [
+        "Извините, в супе нет мяса.",
+        "Извините, суп закончился."
+      ],
+      "parts": [
+        [
+          "et",
+          "мясо"
+        ],
+        [
+          "var",
+          "есть"
+        ]
+      ]
+    },
+    {
+      "who": "guest",
+      "text": "Bu kadar. Hesap, lütfen.",
+      "ru": "Это всё. Счёт, пожалуйста.",
+      "accept": [
+        "Bu kadar Hesabı alabilir miyim",
+        "Bu kadar Hesabı alabilir miyim lütfen",
+        "Bu kadar Hesabı alabilir miyiz",
+        "Bu kadar Hesabı alabilir miyiz lütfen",
+        "Bu kadar Hesabı verir misiniz",
+        "Bu kadar Hesabı verir misiniz lütfen",
+        "Bu kadar Hesabı getirir misiniz",
+        "Bu kadar Hesabı getirir misiniz lütfen",
+        "Bu kadar Hesabı rica edebilir miyim",
+        "Bu kadar Hesabı rica edebilir miyim lütfen",
+        "Bu kadar Hesabı istiyorum",
+        "Bu kadar Hesabı istiyorum lütfen",
+        "Hepsi bu Hesap lütfen",
+        "Hepsi bu Hesabı alabilir miyim",
+        "Hepsi bu Hesabı alabilir miyim lütfen",
+        "Hepsi bu Hesabı alabilir miyiz",
+        "Hepsi bu Hesabı alabilir miyiz lütfen",
+        "Hepsi bu Hesabı verir misiniz",
+        "Hepsi bu Hesabı verir misiniz lütfen",
+        "Hepsi bu Hesabı getirir misiniz",
+        "Hepsi bu Hesabı getirir misiniz lütfen",
+        "Hepsi bu Hesabı rica edebilir miyim",
+        "Hepsi bu Hesabı rica edebilir miyim lütfen",
+        "Hepsi bu Hesabı istiyorum",
+        "Hepsi bu Hesabı istiyorum lütfen",
+        "Hepsi bu kadar Hesap lütfen",
+        "Hepsi bu kadar Hesabı alabilir miyim",
+        "Hepsi bu kadar Hesabı alabilir miyim lütfen",
+        "Hepsi bu kadar Hesabı alabilir miyiz",
+        "Hepsi bu kadar Hesabı alabilir miyiz lütfen",
+        "Hepsi bu kadar Hesabı verir misiniz",
+        "Hepsi bu kadar Hesabı verir misiniz lütfen",
+        "Hepsi bu kadar Hesabı getirir misiniz",
+        "Hepsi bu kadar Hesabı getirir misiniz lütfen",
+        "Hepsi bu kadar Hesabı rica edebilir miyim",
+        "Hepsi bu kadar Hesabı rica edebilir miyim lütfen",
+        "Hepsi bu kadar Hesabı istiyorum",
+        "Hepsi bu kadar Hesabı istiyorum lütfen"
+      ],
+      "parts": [
+        [
+          "bu kadar",
+          "всё, достаточно"
+        ],
+        [
+          "hesap",
+          "счёт"
+        ]
+      ]
+    },
+    {
+      "who": "local",
+      "text": "Nerelisiniz? Çocuğunuz var mı?",
+      "ru": "Откуда вы? У вас есть дети?",
+      "wrong": [
+        "Куда вы едете? У вас есть билет?",
+        "Как вас зовут? У вас есть дети?"
+      ],
+      "parts": [
+        [
+          "çocuğunuz",
+          "ваш ребёнок"
+        ]
+      ]
+    },
+    {
+      "who": "tourist",
+      "text": "Bişkekliyim. İki çocuğum var.",
+      "ru": "Я из Бишкека. У меня двое детей.",
+      "accept": [
+        "Ben Bişkekliyim. İki çocuğum var",
+        "Ben Bişkekliyim. Benim iki çocuğum var",
+        "Bişkekliyim. Benim iki çocuğum var",
+        "Bişkek'liyim. İki çocuğum var"
+      ],
+      "parts": [
+        [
+          "iki",
+          "два"
+        ],
+        [
+          "var",
+          "есть"
+        ]
+      ]
+    },
+    {
+      "who": "doctor",
+      "text": "Nereniz ağrıyor? Uzun zamandır mı?",
+      "ru": "Что у вас болит? Давно?",
+      "wrong": [
+        "Что у вас болит? Сильно?",
+        "Кто болеет? Давно?"
+      ],
+      "parts": [
+        [
+          "uzun zamandır",
+          "давно"
+        ]
+      ]
+    },
+    {
+      "who": "patient",
+      "text": "Başım ağrıyor. Eczane nerede?",
+      "ru": "У меня болит голова. Где аптека?",
+      "accept": [
+        "Benim başım ağrıyor. Eczane nerede",
+        "Başım ağrıyor. Eczane nerde",
+        "Baş ağrım var. Eczane nerede"
+      ],
+      "parts": [
+        [
+          "başım",
+          "моя голова"
+        ],
+        [
+          "eczane",
+          "аптека"
+        ]
+      ]
+    }
+  ]
+}
